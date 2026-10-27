@@ -88,7 +88,7 @@
   top: -4px;
   bottom: -4px;
   width: 2px;
-  background: var(--cyan);
+  background: var(--accent);
   border-radius: 1px;
   transform: translateX(-50%);
 }
@@ -105,7 +105,7 @@
 .threshold-tick-label {
   position: absolute;
   transform: translateX(-50%);
-  color: var(--cyan);
+  color: var(--accent);
   font-weight: 600;
   font-size: 10px;
 }

@@ -47,7 +47,7 @@
 .tech-note code {
   font-family: ui-monospace, Consolas, monospace;
   font-size: 11px;
-  color: var(--cyan);
+  color: var(--accent);
 }
 
 .tech-rows {

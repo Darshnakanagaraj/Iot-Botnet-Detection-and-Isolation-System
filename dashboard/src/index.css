@@ -3,7 +3,7 @@
 :root {
   --white:  #FFFFFF;
   --navy:   #0F172A;
-  --cyan:   #06B6D4;
+  --accent: #06B6D4;
   --navy-5: rgba(15,23,42,0.05);
   --navy-8: rgba(15,23,42,0.08);
   --border: rgba(15,23,42,0.1);

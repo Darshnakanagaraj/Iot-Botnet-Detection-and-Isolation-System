@@ -1,0 +1,58 @@
+.page-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+}
+
+.page-title {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--navy);
+  letter-spacing: -0.01em;
+}
+
+.page-subtitle {
+  font-size: 13px;
+  color: var(--muted);
+  margin-top: 2px;
+}
+
+.conn-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  font-weight: 500;
+  padding: 5px 11px;
+  border-radius: 20px;
+  border: 1px solid var(--border);
+  background: var(--white);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.conn-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.conn-badge.online     { color: var(--accent); border-color: rgba(6,182,212,0.25); }
+.conn-badge.online .conn-dot { background: var(--accent); animation: pulse-dot 2.4s ease-in-out infinite; }
+
+.conn-badge.connecting { color: var(--muted); }
+.conn-badge.connecting .conn-dot { background: var(--muted); }
+
+.conn-badge.offline    { color: var(--navy); border-color: var(--border); }
+.conn-badge.offline .conn-dot { background: var(--navy); opacity: 0.4; }
+
+@keyframes pulse-dot {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.3; }
+}

@@ -1,83 +1,52 @@
-.app {
+/* ── Shell layout ── */
+.app-shell {
+  display: flex;
   min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  background: var(--bg);
 }
 
-.main {
+.app-content {
   flex: 1;
-  width: 100%;
-  max-width: 860px;
+  min-width: 0;
+  background: var(--bg);
+  overflow-y: auto;
+}
+
+/* ── Shared page wrapper (used by every page) ── */
+.page {
+  max-width: 900px;
   margin: 0 auto;
-  padding: 28px 20px 40px;
+  padding: 28px 24px 48px;
   display: flex;
   flex-direction: column;
   gap: 16px;
 }
 
-/* Two-column row for WhatHappened + WhatWeDid */
-.two-col {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 16px;
-  align-items: start;
-}
-
-/* Footer */
-.footer {
-  border-top: 1px solid var(--border);
-  padding: 12px 24px;
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  font-size: 11px;
-  color: var(--muted);
+/* ── Shared card (used by all section panels) ── */
+.section-card {
   background: var(--white);
-  flex-wrap: wrap;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 22px 24px;
+  box-shadow: 0 1px 4px var(--navy-8);
 }
 
-.sep { opacity: 0.4; }
-
-/* Responsive */
-@media (max-width: 700px) {
-  .two-col {
-    grid-template-columns: 1fr;
-  }
+.section-heading {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--navy);
+  margin-bottom: 6px;
 }
 
-@media (max-width: 480px) {
-  .main { padding: 16px 12px 32px; gap: 12px; }
+.section-narrative {
+  font-size: 13px;
+  color: var(--muted);
+  line-height: 1.6;
+  margin-bottom: 16px;
 }
 
-.simulation-actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 12px;
-  margin-top: 20px;
-}
+/* ── Responsive: collapse sidebar on small screens ── */
+@media (max-width: 768px) {
+  .app-shell { flex-direction: column; }
 
-.simulation-actions button {
-  border: 1px solid #0d9488;
-  border-radius: 8px;
-  padding: 11px 16px;
-  background: #0d9488;
-  color: #ffffff;
-  font: inherit;
-  font-weight: 600;
-  cursor: pointer;
-}
-
-.simulation-actions button:hover:not(:disabled) {
-  filter: brightness(0.94);
-}
-
-.simulation-actions button:disabled {
-  opacity: 0.55;
-  cursor: not-allowed;
-}
-
-.simulation-actions button:focus-visible {
-  outline: 3px solid #243b53;
-  outline-offset: 3px;
+  .page { padding: 16px 14px 40px; }
 }
